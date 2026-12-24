@@ -4,7 +4,7 @@
 
 ## 0. 下载与解压
 
-1. 点这里下载：[完整安装包 ZIP](https://aka.doubaocdn.com/s/4j5fEzVaMx)（约 7.7 MB）。
+1. 点这里下载：[完整安装包 ZIP](https://aka.doubaocdn.com/s/Xbh1hW0POP)（约 7.7 MB）。
 2. 右键 ZIP → **全部解压缩**，得到目录：
 
 ```text
@@ -15,6 +15,8 @@
    ├─ 光标试用.html
    ├─ 套装预览.png
    ├─ 使用说明.txt
+   ├─ LICENSE.txt
+   ├─ THIRD-PARTY-NOTICES.txt
    ├─ 光标/      （01 ~ 15，共 15 个 CUR / ANI）
    └─ 透明图片/  （15 张 PNG）
 ```

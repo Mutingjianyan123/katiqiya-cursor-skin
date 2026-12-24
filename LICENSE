@@ -1,0 +1,36 @@
+MIT License
+
+Copyright (c) 2026 Mutingjianyan123
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+适用范围 / Scope
+
+本许可适用于本仓库中的原创内容：说明文档、宣传图，以及本套角色鼠标指针的
+美术资源（CUR / ANI / PNG）。
+
+以下随套装附带的部分不适用本许可，仍归原作者并按其条款授权，
+详见 THIRD-PARTY-NOTICES.md：
+  - 一键安装.exe / 一键还原.exe（由第三方工具的 CursorSetup.cs 编译生成）
+  - 光标试用.html 中内嵌的页面模板与运行片段
+
+《鸣潮》角色“卡提希娅”及其形象版权归库洛游戏（KURO GAMES）所有；
+本项目为非商业同人作品，不代表官方，也不暗示任何官方背书。
